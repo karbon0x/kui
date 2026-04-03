@@ -30,7 +30,7 @@
   "dependencies": {
     "@kui-shell/core": "8.0.6",
     "@IBM/kui": "*",
-    "debug": "4.1.1"
+    "debug": "4.4.3"
   },
   "krew": {
     "commandPrefix": "kubeui"
