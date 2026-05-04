@@ -28,8 +28,8 @@
     "@kui-shell/core": "*",
     "@kui-shell/plugin-wskflow": "*",
     "@kui-shell/plugin-kubectl": "*",
-    "debug": "4.1.1",
-    "js-yaml": "3.13.1"
+    "debug": "4.4.3",
+    "js-yaml": "3.14.2"
   },
   "kui": {
     "headless": false
