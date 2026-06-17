@@ -17,7 +17,7 @@
     "@kui-shell/core": "*",
     "@kui-shell/plugin-kubectl": "*",
     "bytes-iec": "3.1.0",
-    "uuid": "7.0.2"
+    "uuid": "14.0.0"
   },
   "publishConfig": {
     "access": "public"
